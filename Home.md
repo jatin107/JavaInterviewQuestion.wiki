@@ -1,4 +1,4 @@
 Welcome to the JavaInterviewQuestion wiki!
 
-
-1.Step to configure your intellij Project in github
+### Task List
+1. [Steps to configure your intellij Project in github](https://github.com/jatin107/JavaInterviewQuestion/wiki/Step-to-configure-your-intellij-Project-in-github)
