@@ -1,4 +1,4 @@
 Welcome to the JavaInterviewQuestion wiki!
 
 
-1.Simple sava file in GitHub!!!
+1.Step to configure your intellij Project in github
